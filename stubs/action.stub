@@ -1,0 +1,22 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Support\Facades\DB;
+
+class {{ class }}
+{
+    /**
+     * Execute the action.
+     *
+     * @return mixed
+     */
+    public function execute()
+    {
+        {{ transaction_start }}
+        // TODO: Implement action logic here
+
+        return true;
+        {{ transaction_end }}
+    }
+}

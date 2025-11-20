@@ -1,0 +1,31 @@
+{
+  "name": "haykel/laravel-action-maker",
+  "description": "A Laravel command to generate Action classes with optional DB transactions and Pest tests.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Haykel",
+      "email": "hayk.rekik@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "YourName\\ActionMaker\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.1",
+    "illuminate/console": "^10.0|^11.0",
+    "illuminate/support": "^10.0|^11.0",
+    "illuminate/filesystem": "^10.0|^11.0"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Haykel\\ActionMaker\\ActionMakerServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable"
+}

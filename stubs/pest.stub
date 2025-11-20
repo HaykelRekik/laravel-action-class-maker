@@ -1,0 +1,11 @@
+<?php
+
+use {{ full_action_class }};
+
+test('{{ action_name }} executes successfully', function () {
+    $action = new {{ action_class }}();
+
+    $result = $action->execute();
+
+    expect($result)->toBeTrue();
+});
