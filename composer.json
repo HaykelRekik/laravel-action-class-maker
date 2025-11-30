@@ -1,24 +1,40 @@
 {
   "name": "haykel/laravel-action-maker",
-  "description": "A Laravel command to generate Action classes with optional DB transactions and Pest tests.",
+  "description": "A Laravel package to generate Action classes with optional DB transactions and Pest tests.",
   "type": "library",
   "license": "MIT",
+  "keywords": [
+    "laravel",
+    "action",
+    "generator",
+    "pest",
+    "command"
+  ],
   "authors": [
     {
-      "name": "Haykel",
+      "name": "Haykel Rekik",
       "email": "hayk.rekik@gmail.com"
     }
   ],
+  "require": {
+    "php": "^8.0",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "illuminate/contracts": "^10.0|^11.0|^12.0"
+  },
+  "require-dev": {
+    "pestphp/pest": "^2.0|^3.0",
+    "orchestra/testbench": "^8.0|^9.0",
+    "phpunit/phpunit": "^10.0|^11.0"
+  },
   "autoload": {
     "psr-4": {
-      "YourName\\ActionMaker\\": "src/"
+      "Haykel\\ActionMaker\\": "src/"
     }
   },
-  "require": {
-    "php": "^8.1",
-    "illuminate/console": "^10.0|^11.0",
-    "illuminate/support": "^10.0|^11.0",
-    "illuminate/filesystem": "^10.0|^11.0"
+  "autoload-dev": {
+    "psr-4": {
+      "Haykel\\ActionMaker\\Tests\\": "tests/"
+    }
   },
   "extra": {
     "laravel": {
@@ -27,5 +43,17 @@
       ]
     }
   },
-  "minimum-stability": "stable"
+  "config": {
+    "sort-packages": true,
+    "preferred-install": "dist",
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "test": "vendor/bin/pest",
+    "test-coverage": "vendor/bin/pest --coverage"
+  }
 }

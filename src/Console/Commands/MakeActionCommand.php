@@ -1,6 +1,6 @@
 <?php
 
-namespace YourName\ActionMaker\Console\Commands;
+namespace Haykel\ActionMaker\Console\Commands;
 
 use Illuminate\Console\GeneratorCommand;
 use Symfony\Component\Console\Input\InputOption;
