@@ -4,14 +4,15 @@ namespace {{ namespace }};
 
 use Illuminate\Support\Facades\DB;
 
-class {{ class }}
+final class {{ class }}
 {
     /**
      * Execute the action.
      *
      * @return mixed
+     * @throws \Throwable
      */
-    public function execute()
+    public function execute(): mixed
     {
         {{ transaction_start }}
         // TODO: Implement action logic here
